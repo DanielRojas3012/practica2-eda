@@ -1,0 +1,9 @@
+variable,tipo,medida,asociacion
+Sex,categórica,V de Cramér,0.543
+Pclass,categórica,V de Cramér,0.34
+cabina_registrada,numérica,|r punto-biserial|,0.317
+Fare,numérica,|r punto-biserial|,0.257
+Embarked,categórica,V de Cramér,0.182
+Parch,numérica,|r punto-biserial|,0.082
+Age,numérica,|r punto-biserial|,0.077
+SibSp,numérica,|r punto-biserial|,0.035

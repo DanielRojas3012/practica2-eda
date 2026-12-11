@@ -1,0 +1,5 @@
+estrategia,n,media,mediana,desv_est,varianza,%valor_mas_repetido,KS_vs_observados,cambio_varianza_%
+Observados (sin ausentes),575,29.808,28.5,14.485,209.821,4.522,0.0,0.0
+A: media,712,29.808,29.808,13.015,169.392,19.242,0.102,-19.27
+B: mediana,712,29.556,28.5,13.025,169.658,19.522,0.096,-19.14
+Opcional: KNN,712,30.31,30.0,13.747,188.992,3.652,0.049,-9.93

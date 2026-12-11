@@ -1,0 +1,9 @@
+# Declaración de uso de IA generativa
+
+Herramienta: Claude (Anthropic), modelo Claude Opus 5.5, entre el 2 y el 11 de diciembre de 2026.
+
+Hice la práctica de forma individual y con poco tiempo, así que usé IA para avanzar más rápido. La usé para entender el enunciado y elegir los datasets (Titanic y Telco Customer Churn), para escribir los módulos de `src/` (`datos.py`, `perfilado.py`, `preprocesamiento.py`, `modelado.py` y `graficas.py`), los dos notebooks, las figuras, las tablas de `resultados/`, el README y el borrador del reporte (ficha técnica, informe ejecutivo y conclusiones). También la usé para revisar la práctica completa contra la rúbrica antes de entregarla y para corregir la redacción de mi reflexión. La declaro completa porque la política de la práctica pide identificar de forma explícita toda la asistencia de IA generativa.
+
+Lo que hice yo: revisé el código y los resultados hasta poder explicar cada decisión (la imputación con mediana e indicador de ausencia en el Titanic y `TotalCharges = 0` en Telco, la winsorización solo de `Fare` con percentiles 1–99 y la ponderación de clases), ejecuté los dos notebooks para comprobar que los resultados se reproducen con la semilla 42, verifiqué que las cifras del reporte coincidieran con las tablas y escribí la reflexión sobre el uso de IA.
+
+Errores del modelo que se detectaron: la primera versión aplicaba la winsorización IQR a todas las numéricas, y como el IQR de `Parch` es 0, todos sus valores quedaban en cero (se dejó en el notebook como comparación); varias cifras del texto de interpretación no coincidían con los resultados reales (supervivencia por edad, asimetría de `Fare` y tasas de abandono por contrato) y se corrigieron. Además, en Telco no hay categóricas con ausentes, así que la comparación moda vs. "Desconocido" solo se pudo hacer con `Embarked` del Titanic, y así se declara en el notebook.

@@ -1,0 +1,295 @@
+{
+  "dimensiones": [
+    891,
+    12
+  ],
+  "generales": {
+    "filas": 891,
+    "columnas": 12,
+    "filas_duplicadas": 0,
+    "constantes": [],
+    "casi_constantes": [],
+    "identificadores_unicos": [
+      "PassengerId",
+      "Name"
+    ],
+    "celdas_texto_vacio": {},
+    "categorias_inconsistentes": {}
+  },
+  "supervivencia_sexo_clase": {
+    "female": {
+      "1ra": 96.8,
+      "2da": 92.1,
+      "3ra": 50.0
+    },
+    "male": {
+      "1ra": 36.9,
+      "2da": 15.7,
+      "3ra": 13.5
+    }
+  },
+  "split": {
+    "train": 712,
+    "test": 179
+  },
+  "age_ausente_supervivencia": {
+    "false": 40.6,
+    "true": 29.4
+  },
+  "imputacion_age": {
+    "Observados (sin ausentes)": {
+      "n": 575,
+      "media": 29.808,
+      "mediana": 28.5,
+      "desv_est": 14.485,
+      "varianza": 209.821,
+      "%valor_mas_repetido": 4.522,
+      "KS_vs_observados": 0.0,
+      "cambio_varianza_%": 0.0
+    },
+    "A: media": {
+      "n": 712,
+      "media": 29.808,
+      "mediana": 29.808,
+      "desv_est": 13.015,
+      "varianza": 169.392,
+      "%valor_mas_repetido": 19.242,
+      "KS_vs_observados": 0.102,
+      "cambio_varianza_%": -19.27
+    },
+    "B: mediana": {
+      "n": 712,
+      "media": 29.556,
+      "mediana": 28.5,
+      "desv_est": 13.025,
+      "varianza": 169.658,
+      "%valor_mas_repetido": 19.522,
+      "KS_vs_observados": 0.096,
+      "cambio_varianza_%": -19.14
+    },
+    "Opcional: KNN": {
+      "n": 712,
+      "media": 30.31,
+      "mediana": 30.0,
+      "desv_est": 13.747,
+      "varianza": 188.992,
+      "%valor_mas_repetido": 3.652,
+      "KS_vs_observados": 0.049,
+      "cambio_varianza_%": -9.93
+    }
+  },
+  "imputacion_modelo": {
+    "A: media / moda": {
+      "accuracy": 0.8038,
+      "f1": 0.738,
+      "f1_std": 0.0233,
+      "roc_auc": 0.8575
+    },
+    "B: mediana / Desconocido": {
+      "accuracy": 0.8052,
+      "f1": 0.7394,
+      "f1_std": 0.0207,
+      "roc_auc": 0.8576
+    },
+    "Opcional: KNN / moda": {
+      "accuracy": 0.8043,
+      "f1": 0.736,
+      "f1_std": 0.0233,
+      "roc_auc": 0.8563
+    },
+    "A + indicador de ausencia": {
+      "accuracy": 0.8062,
+      "f1": 0.74,
+      "f1_std": 0.0235,
+      "roc_auc": 0.8573
+    },
+    "B + indicador de ausencia": {
+      "accuracy": 0.8057,
+      "f1": 0.7392,
+      "f1_std": 0.0229,
+      "roc_auc": 0.8573
+    }
+  },
+  "winsor": {
+    "limites_iqr": [
+      -26.7605,
+      65.6563
+    ],
+    "limites_pct": [
+      0.0,
+      227.525
+    ],
+    "tabla": {
+      "Original": {
+        "media": 31.82,
+        "mediana": 14.454,
+        "desv_est": 48.059,
+        "min": 0.0,
+        "max": 512.329,
+        "asimetria": 4.646,
+        "valores_recortados": 0
+      },
+      "IQR [-26.76, 65.66]": {
+        "media": 23.958,
+        "mediana": 14.454,
+        "desv_est": 20.513,
+        "min": 0.0,
+        "max": 65.656,
+        "asimetria": 1.081,
+        "valores_recortados": 91
+      },
+      "P1\u2013P99 [0.00, 227.53]": {
+        "media": 30.816,
+        "mediana": 14.454,
+        "desv_est": 40.996,
+        "min": 0.0,
+        "max": 227.525,
+        "asimetria": 2.925,
+        "valores_recortados": 7
+      }
+    }
+  },
+  "winsor_modelo": {
+    "Sin winsorizar": {
+      "accuracy": 0.8062,
+      "f1": 0.74,
+      "f1_std": 0.0235,
+      "roc_auc": 0.8573
+    },
+    "Winsor IQR (Fare)": {
+      "accuracy": 0.8001,
+      "f1": 0.7322,
+      "f1_std": 0.0223,
+      "roc_auc": 0.8604
+    },
+    "Winsor P1\u2013P99 (Fare)": {
+      "accuracy": 0.8057,
+      "f1": 0.7399,
+      "f1_std": 0.0224,
+      "roc_auc": 0.8569
+    },
+    "Winsor IQR (todas, error did\u00e1ctico)": {
+      "accuracy": 0.794,
+      "f1": 0.7224,
+      "f1_std": 0.026,
+      "roc_auc": 0.8551
+    }
+  },
+  "config_recomendada": {
+    "preprocesamiento": {
+      "imput_num": "median",
+      "imput_cat": "most_frequent",
+      "indicador": true,
+      "winsor": "pct",
+      "cols_winsor": [
+        "Fare"
+      ]
+    },
+    "balanceo": "Ponderaci\u00f3n de clases"
+  },
+  "desbalance": {
+    "conteo": {
+      "0": 549,
+      "1": 342
+    },
+    "porcentaje": {
+      "0": 61.62,
+      "1": 38.38
+    },
+    "IR": 1.605,
+    "desbalanceado(IR>1.5)": true
+  },
+  "balanceo_cv": {
+    "Sin balanceo": {
+      "accuracy": 0.8057,
+      "balanced_acc": 0.7899,
+      "precision": 0.7618,
+      "recall": 0.7217,
+      "f1": 0.7399,
+      "roc_auc": 0.8569,
+      "pr_auc": 0.8316
+    },
+    "Ponderaci\u00f3n de clases": {
+      "accuracy": 0.7935,
+      "balanced_acc": 0.7897,
+      "precision": 0.7165,
+      "recall": 0.773,
+      "f1": 0.7416,
+      "roc_auc": 0.8559,
+      "pr_auc": 0.8275
+    },
+    "Sobremuestreo aleatorio": {
+      "accuracy": 0.7964,
+      "balanced_acc": 0.7941,
+      "precision": 0.7162,
+      "recall": 0.784,
+      "f1": 0.7464,
+      "roc_auc": 0.8563,
+      "pr_auc": 0.8296
+    },
+    "Submuestreo aleatorio": {
+      "accuracy": 0.7922,
+      "balanced_acc": 0.7883,
+      "precision": 0.7141,
+      "recall": 0.7717,
+      "f1": 0.74,
+      "roc_auc": 0.855,
+      "pr_auc": 0.8241
+    },
+    "SMOTE": {
+      "accuracy": 0.7978,
+      "balanced_acc": 0.7924,
+      "precision": 0.7247,
+      "recall": 0.7693,
+      "f1": 0.7443,
+      "roc_auc": 0.8558,
+      "pr_auc": 0.8288
+    }
+  },
+  "tamanos_remuestreo": {
+    "Original": {
+      "clase 0": 439,
+      "clase 1": 273
+    },
+    "Sobremuestreo": {
+      "clase 0": 439,
+      "clase 1": 439
+    },
+    "Submuestreo": {
+      "clase 0": 273,
+      "clase 1": 273
+    },
+    "SMOTE": {
+      "clase 0": 439,
+      "clase 1": 439
+    }
+  },
+  "prueba_final": {
+    "L\u00ednea base (mediana, sin winsor, sin balanceo)": {
+      "accuracy": 0.8101,
+      "balanced_acc": 0.7887,
+      "precision": 0.7869,
+      "recall": 0.6957,
+      "f1": 0.7385,
+      "roc_auc": 0.8379,
+      "pr_auc": 0.7855,
+      "TP": 48,
+      "FP": 13,
+      "FN": 21,
+      "TN": 97
+    },
+    "Recomendado: Ponderaci\u00f3n de clases": {
+      "accuracy": 0.7877,
+      "balanced_acc": 0.7814,
+      "precision": 0.7123,
+      "recall": 0.7536,
+      "f1": 0.7324,
+      "roc_auc": 0.8398,
+      "pr_auc": 0.7839,
+      "TP": 52,
+      "FP": 21,
+      "FN": 17,
+      "TN": 89
+    }
+  }
+}

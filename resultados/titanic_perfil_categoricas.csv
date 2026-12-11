@@ -1,0 +1,4 @@
+variable,tipo,validos,ausentes,%ausentes,unicos,moda,%moda,categorias_raras(<1%),top_frecuencias
+Pclass,str,891,0,0.0,3,3ra,55.11,0,"3ra: 55.1%, 1ra: 24.2%, 2da: 20.7%"
+Sex,str,891,0,0.0,2,male,64.76,0,"male: 64.8%, female: 35.2%"
+Embarked,str,889,2,0.22,3,S,72.44,0,"S: 72.4%, C: 18.9%, Q: 8.7%"

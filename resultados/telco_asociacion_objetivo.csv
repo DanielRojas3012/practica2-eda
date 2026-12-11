@@ -1,0 +1,20 @@
+variable,tipo,medida,asociacion
+Contract,categórica,V de Cramér,0.41
+tenure,numérica,|r punto-biserial|,0.352
+OnlineSecurity,categórica,V de Cramér,0.347
+TechSupport,categórica,V de Cramér,0.343
+InternetService,categórica,V de Cramér,0.322
+PaymentMethod,categórica,V de Cramér,0.303
+OnlineBackup,categórica,V de Cramér,0.292
+DeviceProtection,categórica,V de Cramér,0.282
+StreamingMovies,categórica,V de Cramér,0.231
+StreamingTV,categórica,V de Cramér,0.231
+TotalCharges,numérica,|r punto-biserial|,0.199
+MonthlyCharges,numérica,|r punto-biserial|,0.193
+PaperlessBilling,categórica,V de Cramér,0.192
+Dependents,categórica,V de Cramér,0.164
+SeniorCitizen,categórica,V de Cramér,0.151
+Partner,categórica,V de Cramér,0.15
+MultipleLines,categórica,V de Cramér,0.04
+PhoneService,categórica,V de Cramér,0.012
+gender,categórica,V de Cramér,0.009

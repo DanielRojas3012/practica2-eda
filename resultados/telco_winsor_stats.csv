@@ -1,0 +1,10 @@
+,,media,mediana,desv_est,min,max,recortados
+TotalCharges,Original,2302.6,1398.12,2279.17,18.85,8684.8,0.0
+TotalCharges,IQR,2302.6,1398.12,2279.17,18.85,8684.8,0.0
+TotalCharges,P1–P99,2300.04,1398.12,2272.47,19.9,8040.22,112.0
+MonthlyCharges,Original,64.93,70.5,30.14,18.4,118.75,0.0
+MonthlyCharges,IQR,64.93,70.5,30.14,18.4,118.75,0.0
+MonthlyCharges,P1–P99,64.92,70.5,30.11,19.2,114.98,107.0
+tenure,Original,32.49,29.0,24.57,0.0,72.0,0.0
+tenure,IQR,32.49,29.0,24.57,0.0,72.0,0.0
+tenure,P1–P99,32.49,29.0,24.57,1.0,72.0,8.0
